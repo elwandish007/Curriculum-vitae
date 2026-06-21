@@ -1,0 +1,177 @@
+/* ---- Style général ---- */
+body {
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', Times, serif;
+  background-color: #e8e8e0;
+  color: #2f3d2b;
+  font-size: 14px;
+}
+
+/* ---- partie-cv ---- */
+.partie-cv {
+  display: flex;
+  flex-direction: row;
+  width: 850px;
+  margin: 40px auto;
+  min-height: 1100px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ---- COLONNE DE GAUCHE ---- */
+.collone-gauche {
+  width: 32%;
+  background-color: #3b5e3f;
+  padding: 30px 20px;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+/* Rectangle titre gauche */
+.section-titre {
+  background-color: #2e4a31;
+  color: #fff;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-align: center;
+  padding: 8px 10px;
+  margin: 20px 0 14px 0;
+  border-radius: 0;
+}
+
+/* Premier rectangle sans marge top */
+.collone-gauche .section-titre:first-child {
+  margin-top: 0;
+}
+
+/* Liste contact */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px 0;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.icone {
+  font-size: 15px;
+}
+
+/* Listes compétences / intérêts */
+.collone-gauche ul {
+  padding-left: 18px;
+  margin: 0 0 8px 0;
+}
+
+.collone-gauche ul li {
+  margin-bottom: 6px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* Sous-titres compétences (soulignés + gras) */
+.sous-titre-comp {
+  font-weight: bold;
+  text-decoration: underline;
+  margin: 10px 0 4px 0;
+  font-size: 13px;
+}
+
+/* Langues */
+.collone-gauche p {
+  font-size: 13px;
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+/* ---- COLONNE DE DROITE ---- */
+.collone-droite {
+  width: 68%;
+  background-color: #f5f5ee;
+  padding: 35px 35px 30px 35px;
+  box-sizing: border-box;
+}
+
+/* Grand titre "Titre" en haut */
+.grand-titre {
+  font-family: 'Georgia', serif;
+  font-size: 30px;
+  color: #2e4a31;
+  margin: 0 0 20px 0;
+  font-weight: bold;
+  line-height: 1;
+}
+
+/* Nom */
+.nom {
+  font-family: 'Georgia', serif;
+  font-size: 25px;
+  color: #2f3d2b;
+  font-weight: normal;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 22px 0;
+  border: none;
+}
+
+/* ---- Bandeaux de section (droite) ---- */
+.bandeau {
+  background-color: #3b5e3f;
+  color: #fff;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-align: center;
+  padding: 9px 15px;
+  margin: 22px 0 14px 0;
+  text-transform: uppercase;
+}
+
+/* ---- Entrées (formations, expériences…) ---- */
+.entree {
+  margin-bottom: 14px;
+}
+
+.entree-titre {
+  margin: 0 0 2px 0;
+  font-size: 13.5px;
+  color: #2f3d2b;
+}
+
+.entree-lieu {
+  margin: 0 0 4px 20px;
+  font-size: 13px;
+  color: #444;
+  font-style: italic;
+}
+
+.collone-droite ul {
+  padding-left: 22px;
+  margin: 4px 0 0 0;
+}
+
+.collone-droite ul li {
+  font-size: 13px;
+  margin-bottom: 3px;
+  line-height: 1.45;
+}
+
+/* ---- Footer / lien lettre ---- */
+footer {
+  margin-top: 30px;
+  text-align: left;
+}
+
+footer a {
+  color: #3b5e3f;
+  font-weight: bold;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
